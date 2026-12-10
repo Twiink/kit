@@ -1,5 +1,21 @@
 # @sveltejs/kit
 
+## 3.5.3
+
+### Patch Changes
+
+- fix: validate compiled parameter matchers during builds ([#17443](https://github.com/sveltejs/kit/pull/17443))
+
+- fix: respect Vite's `--mode` when loading the config during route analysis and prerendering ([#17984](https://github.com/sveltejs/kit/pull/17984))
+
+- fix: don't throw `state_unsafe_mutation` when a focused remote form field is removed ([#17848](https://github.com/sveltejs/kit/pull/17848))
+
+- fix: initialize missing history records when traversing browser history ([#17501](https://github.com/sveltejs/kit/pull/17501))
+
+- fix: pass `--mode` to the Vite config when running `svelte-kit sync` ([#17984](https://github.com/sveltejs/kit/pull/17984))
+
+- fix: avoid cookie path mismatch warning when the cookie's path is the current path without its trailing slash ([#17967](https://github.com/sveltejs/kit/pull/17967))
+
 ## 3.5.2
 
 ### Patch Changes
